@@ -1,0 +1,58 @@
+{
+  "seed": 1,
+  "simulator": "iverilog",
+  "score": 33,
+  "max": 100,
+  "parts": {
+    "adder": {
+      "points": 10,
+      "max": 10,
+      "passed": 1518,
+      "total": 1518
+    },
+    "mux4": {
+      "points": 0,
+      "max": 8,
+      "note": "missing files"
+    },
+    "decoder": {
+      "points": 0,
+      "max": 8,
+      "note": "missing files"
+    },
+    "comparator": {
+      "points": 8,
+      "max": 8,
+      "passed": 512,
+      "total": 512
+    },
+    "gate_golf": {
+      "points": 0,
+      "max": 6,
+      "note": "missing files"
+    },
+    "tank_level": {
+      "points": 0,
+      "max": 15,
+      "note": "missing files"
+    },
+    "lint": {
+      "points": 15,
+      "max": 15,
+      "warnings": 0
+    },
+    "specs": {
+      "points": 0,
+      "max": 10
+    },
+    "debug": {
+      "points": 0,
+      "max": 10,
+      "entries": 0
+    },
+    "reflection": {
+      "points": 0,
+      "max": 10
+    }
+  }
+}
