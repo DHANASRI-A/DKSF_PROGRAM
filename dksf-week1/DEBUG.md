@@ -95,3 +95,18 @@ Simulator: iverilog    seed: 1
 SCORE: 33 / 100
 Fix the FAIL lines above, log every bug in DEBUG.md, and run again.
 
+
+## Verification Evidence
+
+### Initial Bug Detection
+
+The screenshot below shows the initial test failures for both the adder and comparator before applying the corrections.
+
+![Initial failures](../Pictures/bug1.png)
+
+### Results After Correction
+
+The screenshot below shows the verification results after correcting both RTL implementations.
+
+![Corrected results](../Pictures/result1.png)
+
